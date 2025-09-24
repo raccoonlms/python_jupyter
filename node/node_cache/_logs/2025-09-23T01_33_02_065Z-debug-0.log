@@ -1,0 +1,16 @@
+0 verbose cli D:\node\node.exe D:\node\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.13.0
+3 silly config load:file:D:\node\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Raccoon\.npmrc
+5 silly config load:file:E:\实习\pythonProject_2\node\node_global\etc\npmrc
+6 verbose title npm prefix
+7 verbose argv "prefix" "--global"
+8 verbose logfile logs-max:10 dir:E:\实习\pythonProject_2\node\node_cache\_logs\2025-09-23T01_33_02_065Z-
+9 verbose logfile E:\实习\pythonProject_2\node\node_cache\_logs\2025-09-23T01_33_02_065Z-debug-0.log
+10 verbose cwd E:\实习\pythonProject_2
+11 verbose os Windows_NT 10.0.26100
+12 verbose node v22.13.0
+13 verbose npm  v10.9.2
+14 verbose exit 0
+15 info ok
